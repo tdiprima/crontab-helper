@@ -1,4 +1,4 @@
-![](./assets/social-preview.png)
+# Crontab Helper
 
 Python CLI that turns plain scheduling questions into crontab entries and installs them for you.
 
